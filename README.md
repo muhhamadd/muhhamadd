@@ -1,34 +1,51 @@
-## Salom! Men Muhammad 👋
+## Hi there! I'm Muhammad 👋
 
-Dasturlash orqali murakkab muammolarga sodda va samarali yechimlar topishni yaxshi ko'radigan dasturchiman. Profilimga xush kelibsiz! Bu yerda mening so'nggi loyihalarim va kodlash olamidagi sarguzashtlarim bilan tanishishingiz mumkin.
-
----
-
-### 💫 Men haqimda
-
-*   **🔭 Hozirda ishlayapman:** Zamonaviy veb-ilovalarni yaratish va backend tizimlarini optimallashtirish ustida.
-*   **🌱 Hozirda o'rganyapman:** Katta yuklamaga chidamli (High-Load) tizimlar arxitekturasi va Cloud texnologiyalarini.
-*   **👯 Hamkorlik qilishga tayyorman:** Open-source loyihalar va qiziqarli startaplar ustida birgalikda ishlashga.
-*   **💬 Mendan so'rang:** JavaScript/TypeScript, ma'lumotlar bazasi yoki backend arxitekturasi haqida.
-*   **⚡ Qiziqarli fakt:** Mening kodlarim xatolarsiz ishlagan kunlari dunyodagi eng baxtli odamga aylanaman. 😊
+I'm a passionate developer who loves turning complex problems into clean, efficient, and scalable code. Welcome to my profile! Here you can check out my latest projects and my journey through the coding world.
 
 ---
 
-### 🛠️ Texnologiyalar va Instrumentlar
+### 💫 About Me
 
-| Yo'nalish | Texnologiyalar |
+*   **🔭 I’m currently working on:** Building modern web applications and optimizing backend architectures.
+*   **🌱 I’m currently learning:** High-load system design patterns and Cloud-Native technologies.
+*   **👯 I’m looking to collaborate on:** Open-source projects and exciting startup ideas.
+*   **💬 Ask me about:** JavaScript/TypeScript, database management, or backend engineering.
+*   **⚡ Fun fact:** I am at my happiest when my code compiles and runs with zero errors on the first try. 😊
+
+---
+
+### 🏎️ Ford Mustang GT40 Zone
+
+<!-- Moving Car Animation Effect -->
+<marquee direction="right" scrollamount="8">
+<pre>
+     ______
+  _//_||_  \__
+ [__          _]
+    O----O---O
+</pre>
+</marquee>
+
+*Click the image below to see a real animated GT40 moving!*
+![Ford GT40 Animation](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Z2N3Uzb3Z0ZnFidjVwZHdyY3A0MXRxam5yZW9mNjF4cjRjd3R5eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LwsCiZP9RI8UM/giphy.gif)
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+| Category | Technologies |
 | :--- | :--- |
-| **Dasturlash Tillari** | JavaScript, TypeScript, Python, SQL |
-| **Freymvorklar** | React, Next.js, Node.js, Express |
-| **Ma'lumotlar Bazasi** | PostgreSQL, MongoDB, Redis |
-| **Instrumentlar & DevOps**| Git, Docker, GitHub Actions, Linux |
+| **Languages** | JavaScript, TypeScript, Python, SQL |
+| **Frameworks** | React, Next.js, Node.js, Express |
+| **Databases** | PostgreSQL, MongoDB, Redis |
+| **Tools & DevOps**| Git, Docker, GitHub Actions, Linux |
 
 ---
 
-### 📫 Men bilan bog'lanish
+### 📫 Connect With Me
 
 *   **Telegram:** [@username](https://t.me/username)
 *   **LinkedIn:** [linkedin.com/in/username](https://linkedin.com/in/username)
 *   **Email:** muhammad@example.com
 
-> "Yaxshi kod — bu xuddi yaxshi hazil kabidir. Agar uni tushuntirishga majbur bo'lsangiz, demak u unchalik yaxshi emas."
+> "Clean code always looks like it was written by someone who cares." — *Michael Feathers*
