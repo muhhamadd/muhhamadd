@@ -1,16 +1,34 @@
-## Hi there 👋
+## Salom! Men Muhammad 👋
 
-<!--
-**muhhamadd/muhhamadd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Dasturlash orqali murakkab muammolarga sodda va samarali yechimlar topishni yaxshi ko'radigan dasturchiman. Profilimga xush kelibsiz! Bu yerda mening so'nggi loyihalarim va kodlash olamidagi sarguzashtlarim bilan tanishishingiz mumkin.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💫 Men haqimda
+
+*   **🔭 Hozirda ishlayapman:** Zamonaviy veb-ilovalarni yaratish va backend tizimlarini optimallashtirish ustida.
+*   **🌱 Hozirda o'rganyapman:** Katta yuklamaga chidamli (High-Load) tizimlar arxitekturasi va Cloud texnologiyalarini.
+*   **👯 Hamkorlik qilishga tayyorman:** Open-source loyihalar va qiziqarli startaplar ustida birgalikda ishlashga.
+*   **💬 Mendan so'rang:** JavaScript/TypeScript, ma'lumotlar bazasi yoki backend arxitekturasi haqida.
+*   **⚡ Qiziqarli fakt:** Mening kodlarim xatolarsiz ishlagan kunlari dunyodagi eng baxtli odamga aylanaman. 😊
+
+---
+
+### 🛠️ Texnologiyalar va Instrumentlar
+
+| Yo'nalish | Texnologiyalar |
+| :--- | :--- |
+| **Dasturlash Tillari** | JavaScript, TypeScript, Python, SQL |
+| **Freymvorklar** | React, Next.js, Node.js, Express |
+| **Ma'lumotlar Bazasi** | PostgreSQL, MongoDB, Redis |
+| **Instrumentlar & DevOps**| Git, Docker, GitHub Actions, Linux |
+
+---
+
+### 📫 Men bilan bog'lanish
+
+*   **Telegram:** [@username](https://t.me/username)
+*   **LinkedIn:** [linkedin.com/in/username](https://linkedin.com/in/username)
+*   **Email:** muhammad@example.com
+
+> "Yaxshi kod — bu xuddi yaxshi hazil kabidir. Agar uni tushuntirishga majbur bo'lsangiz, demak u unchalik yaxshi emas."
